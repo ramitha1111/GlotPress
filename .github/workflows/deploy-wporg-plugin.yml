@@ -14,6 +14,7 @@ jobs:
     name: Deploy updates
     runs-on: ubuntu-latest
     environment: wp.org plugin
+    timeout-minutes: 15
 
     steps:
       - name: Check out Git repository
